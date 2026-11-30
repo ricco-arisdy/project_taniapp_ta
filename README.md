@@ -1,16 +1,27 @@
-# project_taniapp_ta
+# TaniApp
 
-A new Flutter project.
+**Aplikasi Pencatatan Hasil Panen dan Pemeliharaan Kebun Kelapa Sawit**
 
-## Getting Started
+TaniApp adalah aplikasi mobile Android untuk membantu pengelola kebun kelapa sawit mencatat data kebun, hasil panen, dan kegiatan pemeliharaan, serta membuat laporan yang dapat diekspor ke PDF. Proyek ini dikembangkan sebagai tugas akhir (skripsi) S1 Teknologi Informasi, Universitas Muhammadiyah Yogyakarta.
 
-This project is a starting point for a Flutter application.
+> **Backend:** repositori ini adalah sisi aplikasi (Flutter). REST API (PHP Native + MySQL) ada di repositori terpisah: [backend-ta](https://github.com/ricco-arisdy/backend-ta)
 
-A few resources to get you started if this is your first Flutter project:
+> **Status demo:** server demo (VPS) sudah dinonaktifkan sehingga aplikasi tidak dapat terhubung ke server publik.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Fitur Utama
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Autentikasi:** registrasi, login, lupa password, dan verifikasi kode OTP yang dikirim melalui email
+- **Pencatatan kebun:** tambah, ubah, dan hapus data kebun
+- **Pencatatan panen:** catat hasil panen per kebun
+- **Pencatatan pemeliharaan:** catat kegiatan perawatan kebun
+- **Laporan:** rekap data panen dan pemeliharaan, dengan **ekspor ke PDF**
+
+## Tech Stack
+
+| Bagian | Teknologi |
+|---|---|
+| Aplikasi | Flutter, Dart (Android) |
+| Arsitektur | MVVM |
+| Komunikasi | REST API (JSON) dengan autentikasi JWT |
+| Backend | PHP Native, MySQL ([backend-ta](https://github.com/ricco-arisdy/backend-ta)) |
+| Package utama | [ISI: salin dari bagian `dependencies` di `pubspec.yaml`] |
