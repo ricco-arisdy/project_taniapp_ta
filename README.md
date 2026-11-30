@@ -24,4 +24,6 @@ TaniApp adalah aplikasi mobile Android untuk membantu pengelola kebun kelapa saw
 | Arsitektur | MVVM |
 | Komunikasi | REST API (JSON) dengan autentikasi JWT |
 | Backend | PHP Native, MySQL ([backend-ta](https://github.com/ricco-arisdy/backend-ta)) |
-| Package utama | [ISI: salin dari bagian `dependencies` di `pubspec.yaml`] |
+| Package utama |   provider: ^6.0.5, http: ^1.1.0, shared_preferences: ^2.2.2, shimmer: ^3.0.0, pdf: ^3.10.7, printing: ^5.11.1, intl: ^0.18.1, fl_chart: ^0.68.0, path_provider: ^2.1.0, permission_handler: ^11.0.0, flutter_dotenv: ^5.1.0 |
+
+
