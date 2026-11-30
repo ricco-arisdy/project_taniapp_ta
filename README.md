@@ -26,4 +26,26 @@ TaniApp adalah aplikasi mobile Android untuk membantu pengelola kebun kelapa saw
 | Backend | PHP Native, MySQL ([backend-ta](https://github.com/ricco-arisdy/backend-ta)) |
 | Package utama |   provider: ^6.0.5, http: ^1.1.0, shared_preferences: ^2.2.2, shimmer: ^3.0.0, pdf: ^3.10.7, printing: ^5.11.1, intl: ^0.18.1, fl_chart: ^0.68.0, path_provider: ^2.1.0, permission_handler: ^11.0.0, flutter_dotenv: ^5.1.0 |
 
+## Screenshot
+
+<!-- ISI: simpan gambar di folder screenshots/ lalu sesuaikan nama file. Hapus kolom yang tidak ada gambarnya -->
+
+| Login | Beranda | Data Kebun |
+|---|---|---|
+| ![Login](screenshots/login.png) | ![Beranda](screenshots/beranda.png) | ![Kebun](screenshots/kebun.png) |
+
+| Panen | Pemeliharaan | Laporan PDF |
+|---|---|---|
+| ![Panen](screenshots/panen.png) | ![Pemeliharaan](screenshots/pemeliharaan.png) | ![Laporan](screenshots/laporan.png) |
+
+## Perancangan Sistem
+
+### Arsitektur Sistem
+
+![Arsitektur TaniApp](docs/arsitektur.png)
+
+### ERD
+
+![ERD TaniApp](docs/erd.png)
+
 
