@@ -1,6 +1,4 @@
-# TaniApp
-
-**Aplikasi Pencatatan Hasil Panen dan Pemeliharaan Kebun Kelapa Sawit**
+# Aplikasi Pencatatan Hasil Panen dan Pemeliharaan Kebun Kelapa Sawit**
 
 TaniApp adalah aplikasi mobile Android untuk membantu pengelola kebun kelapa sawit mencatat data kebun, hasil panen, dan kegiatan pemeliharaan, serta membuat laporan yang dapat diekspor ke PDF. Proyek ini dikembangkan sebagai tugas akhir (skripsi) S1 Teknologi Informasi, Universitas Muhammadiyah Yogyakarta.
 
