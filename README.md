@@ -8,11 +8,13 @@ TaniApp adalah aplikasi mobile Android untuk membantu pengelola kebun kelapa saw
 
 ## Fitur Utama
 
-- **Autentikasi:** registrasi, login, lupa password, dan verifikasi kode OTP yang dikirim melalui email
-- **Pencatatan kebun:** tambah, ubah, dan hapus data kebun
-- **Pencatatan panen:** catat hasil panen per kebun
-- **Pencatatan pemeliharaan:** catat kegiatan perawatan kebun
-- **Laporan:** rekap data panen dan pemeliharaan, dengan **ekspor ke PDF**
+- **Autentikasi pengguna:** Registrasi, masuk, keluar, perubahan nama profil, serta validasi formulir.
+- **Pemulihan kata sandi dengan OTP:** Permintaan kode OTP melalui email, verifikasi kode, dan pengaturan kata sandi baru. Pengiriman email menggunakan PHPMailer dan SMTP.
+- **Dashboard dan ringkasan:** Ringkasan kebun, hasil panen, pemeliharaan, dan informasi pendapatan; riwayat aktivitas terbaru.
+- **Pengelolaan kebun:** Tambah, lihat, ubah, hapus, dan pencarian data kebun.
+- **Panen dan pemeliharaan:** Pencatatan, perubahan, penghapusan, pencarian, dan penyaringan data panen maupun kegiatan pemeliharaan.
+- **Pelaporan dan visualisasi:** Ringkasan pendapatan, biaya pemeliharaan, dan selisih keuangan; filter berdasarkan kebun/periode serta penyajian data visual.
+- **Ekspor laporan PDF:** Mengunduh data laporan yang dipilih dalam bentuk PDF.
 
 ## Tech Stack
 
